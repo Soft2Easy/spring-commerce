@@ -1,0 +1,14 @@
+$kind: http-request
+url: http://localhost:8080/api/auth/signin
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"username\":\"user1\",\r
+
+    \    \"password\":\"password1\"\r
+
+    }"
+settings: {}
+order: 1000

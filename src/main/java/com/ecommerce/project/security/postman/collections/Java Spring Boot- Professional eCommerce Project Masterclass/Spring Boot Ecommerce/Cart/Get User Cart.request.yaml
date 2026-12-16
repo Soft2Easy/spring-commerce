@@ -1,0 +1,11 @@
+$kind: http-request
+url: http://localhost:8080/api/carts/users/cart
+method: GET
+headers:
+  - key: ""
+    value: ""
+    disabled: true
+auth:
+  type: noauth
+settings: {}
+order: 3000

@@ -1,0 +1,20 @@
+$kind: http-request
+url: http://localhost:8080/api/order/users/payments/CARD
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"addressId\": 1,\r
+
+    \  \"pgName\": \"Stripe\",\r
+
+    \  \"pgPaymentId\": \"pi_1FHEhK2eZvKYlo2CcK4UJNdW\",\r
+
+    \  \"pgStatus\": \"succeeded\",\r
+
+    \  \"pgResponseMessage\": \"Payment successful\"\r
+
+    }"
+settings: {}
+order: 1000

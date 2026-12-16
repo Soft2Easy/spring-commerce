@@ -1,0 +1,11 @@
+$kind: http-request
+url: http://localhost:8080/api/carts/products/1/quantity/1
+method: POST
+headers:
+  - key: ""
+    value: ""
+    disabled: true
+auth:
+  type: noauth
+settings: {}
+order: 1000

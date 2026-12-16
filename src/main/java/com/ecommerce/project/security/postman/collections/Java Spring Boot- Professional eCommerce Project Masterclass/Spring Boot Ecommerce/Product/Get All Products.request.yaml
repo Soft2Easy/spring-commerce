@@ -1,0 +1,24 @@
+$kind: http-request
+url: http://localhost:8081/api/public/products?pageNumber=1&sortBy=productId&sortOrder=desc&pageSize=20
+method: GET
+headers:
+  - key: Authorization
+    value: "{{bearer_token_067c}}"
+    disabled: true
+queryParams:
+  - key: pageNumber
+    value: "1"
+  - key: sortBy
+    value: productId
+  - key: sortOrder
+    value: desc
+  - key: keyword
+    value: blender
+    disabled: true
+  - key: category
+    value: Electronics
+    disabled: true
+  - key: pageSize
+    value: "20"
+settings: {}
+order: 5000

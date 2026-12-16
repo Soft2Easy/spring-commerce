@@ -1,0 +1,12 @@
+$kind: http-request
+url: http://localhost:8080/api/public/categories/1
+method: PUT
+body:
+  type: json
+  content: "{\r
+
+    \    \"categoryName\":\"Travel Updated\"\r
+
+    }"
+settings: {}
+order: 4000

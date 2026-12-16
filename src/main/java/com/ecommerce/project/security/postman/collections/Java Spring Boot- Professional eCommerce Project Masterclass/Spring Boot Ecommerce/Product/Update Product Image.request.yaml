@@ -1,0 +1,11 @@
+$kind: http-request
+url: http://localhost:8080/api/products/202/image
+method: PUT
+body:
+  type: formdata
+  content:
+    - type: file
+      key: image
+      src: /C:/Users/FAISAL/Downloads/placeholder.png
+settings: {}
+order: 3000

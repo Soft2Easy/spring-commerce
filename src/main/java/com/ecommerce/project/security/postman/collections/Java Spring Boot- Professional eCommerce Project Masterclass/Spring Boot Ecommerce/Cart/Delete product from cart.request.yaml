@@ -1,0 +1,11 @@
+$kind: http-request
+url: http://localhost:8080/api/carts/1/product/1
+method: DELETE
+headers:
+  - key: ""
+    value: ""
+    disabled: true
+auth:
+  type: noauth
+settings: {}
+order: 5000

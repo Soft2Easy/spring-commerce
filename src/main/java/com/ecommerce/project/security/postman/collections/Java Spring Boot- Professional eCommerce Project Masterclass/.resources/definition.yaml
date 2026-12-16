@@ -1,0 +1,6 @@
+$kind: collection
+name: "Java Spring Boot: Professional eCommerce Project Masterclass"
+description: ""
+variables:
+  - key: bearer_token_067c
+    secret: true

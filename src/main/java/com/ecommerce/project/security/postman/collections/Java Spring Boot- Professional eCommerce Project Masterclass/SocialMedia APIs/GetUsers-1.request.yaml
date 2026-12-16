@@ -1,0 +1,6 @@
+$kind: http-request
+name: GetUsers
+url: http://localhost:8080/social/users/1
+method: GET
+settings: {}
+order: 2000

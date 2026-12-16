@@ -1,0 +1,12 @@
+$kind: http-request
+url: http://localhost:8080/api/public/categories
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"categoryName\":\"Sports & Fitness\"\r
+
+    }"
+settings: {}
+order: 3000

@@ -1,0 +1,18 @@
+$kind: http-request
+url: http://localhost:8080/api/public/categories
+method: GET
+queryParams:
+  - key: pageNumber
+    value: "0"
+    disabled: true
+  - key: pageSize
+    value: "10"
+    disabled: true
+  - key: sortBy
+    value: categoryName
+    disabled: true
+  - key: sortOrder
+    value: desc
+    disabled: true
+settings: {}
+order: 1000

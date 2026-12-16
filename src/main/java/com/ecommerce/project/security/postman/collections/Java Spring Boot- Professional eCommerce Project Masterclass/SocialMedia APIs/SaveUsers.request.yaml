@@ -1,0 +1,18 @@
+$kind: http-request
+url: http://localhost:8081/social/users
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \        \r
+
+    \        \"socialProfile\": {\r
+
+    \            \"description\":\"Test\"\r
+
+    \        }\r
+
+    }"
+settings: {}
+order: 4000

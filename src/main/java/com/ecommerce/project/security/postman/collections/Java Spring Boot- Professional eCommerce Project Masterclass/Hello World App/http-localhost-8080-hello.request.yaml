@@ -1,0 +1,9 @@
+$kind: http-request
+name: http://localhost:8080/hello
+url: http://localhost:8080/hello
+method: POST
+body:
+  type: text
+  content: Spring Boot
+settings: {}
+order: 1000
